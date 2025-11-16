@@ -7,9 +7,6 @@ Demo / Live
 - https://scratch.mit.edu/projects/1242804643 
 - Or open the .sb3 file in the Scratch 3.0 offline editor to play locally.
 
-Screenshots 
-d:\CS50\pset0-GorillaRPG\Gorilla RPG.png
-
 Table of contents
 - Controls
 - Notes and decisions
